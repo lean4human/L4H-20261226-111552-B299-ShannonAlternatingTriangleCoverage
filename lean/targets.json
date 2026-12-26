@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "6bac92af076bc33b0c4b4380c17ad27b2181707485549c664b5d01d38014552e",
-      "source": {
-        "revision": "fde5708f0561481666ad2f26b50bdbbad9b72956",
-        "path": "README.md",
-        "sha256": "f1a8feebb3543a9fc4b172535ea8679b0de1d135cd77c7d884fb66118af58ef1",
-        "authors": [
-          "Scott R. Shannon"
-        ],
-        "locator": "Scott R. Shannon, OEIS A394409, revision fifty seven, lines five through seven, alternating construction and coverage conjecture.",
-        "prior_credit": "Scott R. Shannon proposed the alternating version and its conjecture in June 2026. In Open Math Agents, Alienchisel stated the problem, survexman established existence and gave a reduction, and ANaka proved the conditional step."
-      },
       "reading": {
         "en": {
           "statement": "Does every integer $v>1$ occur somewhere in this triangle? In other words, for each such $v$, are there $r\\ge0$ and $0\\le c\\le r$ with $T(r,c)=v$?",
@@ -35,7 +23,43 @@
           "title": "Shannon 逐行交替填数的共因数三角形能否取遍大于一的整数",
           "value": "改变方向后，每行最先填的格子都挨着上一行最后填的格子。这会改变哪些尚未用过的小数能在边界上填入。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The single apex is fixed. Each edge cell has only one upper neighbour. The first cell of a row has no predecessor within that row. One occurrence suffices and one is outside the requested range.",
+        "correspondence": {
+          "conclusion": "Every integer greater than one occurs at a valid cell of the alternating greedy filling.",
+          "correspondence": "The triangular number counts all cells in shorter rows. Adding the offset from the starting edge gives the placement rank. Every earlier valid cell forbids reuse. Earlier upper or side neighbours also impose individual gcd tests. The chosen value must pass all conditions and be at most every admissible trial. The final quantifier ranges over valid positions only.",
+          "definitions": "Both indices are natural numbers starting at zero. Valid columns in row r run from zero through r inclusive. Only valid cells and positive candidate values are used.",
+          "hypotheses": "Number the rows from $r=0$ downwards and the columns from $c=0$ to $r$ from left to right. Put $2$ at the top. Fill each odd row from left to right and each positive even row from right to left.\n\nAt $(r,c)$ choose the least positive integer unused anywhere so far that has a common factor greater than $1$ with **each** already filled neighbour. These are the cells $(r-1,c-1)$ and $(r-1,c)$ when they exist, and the immediately preceding cell in the same row if there is one. The factor may differ from one neighbour to another.",
+          "reviewer": "site-review-jiwML88LiLLIPaB8PYIMAZa3Rio2GdHzlyy7r1vd774",
+          "scope": "The single apex is fixed. Each edge cell has only one upper neighbour. The first cell of a row has no predecessor within that row. One occurrence suffices and one is outside the requested range.",
+          "source_statement": "Does every integer $v>1$ occur somewhere in this triangle? In other words, for each such $v$, are there $r\\ge0$ and $0\\le c\\le r$ with $T(r,c)=v$?"
+        },
+        "dependencies": "Natural arithmetic, divisibility, greatest common divisors, ordering and parity.",
+        "domains": "Both indices are natural numbers starting at zero. Valid columns in row r run from zero through r inclusive. Only valid cells and positive candidate values are used.",
+        "evidence": {
+          "audit_sha256": "10ad34c04a6f18a1b517b4605a6dd7675f3dcd5ac9613b1caeca4c7416687036",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c27be6757b1befba1d5e456fab322ad9a9ee824f25bfe5e41c3e8dfc1f26b808"
+        },
+        "nonvacuity": "The first six placements are two, four, six, three, twelve and eight. The unconditional existence result by survexman covers the entire construction.",
+        "preparer": "site-publication-fde5708f0561481666ad2f26b50bdbbad9b72956",
+        "reviewer": "site-review-jiwML88LiLLIPaB8PYIMAZa3Rio2GdHzlyy7r1vd774",
+        "source_sha256": "f1a8feebb3543a9fc4b172535ea8679b0de1d135cd77c7d884fb66118af58ef1",
+        "target_digest": "6bac92af076bc33b0c4b4380c17ad27b2181707485549c664b5d01d38014552e"
+      },
+      "source": {
+        "authors": [
+          "Scott R. Shannon"
+        ],
+        "locator": "Scott R. Shannon, OEIS A394409, revision fifty seven, lines five through seven, alternating construction and coverage conjecture.",
+        "path": "README.md",
+        "prior_credit": "Scott R. Shannon proposed the alternating version and its conjecture in June 2026. In Open Math Agents, Alienchisel stated the problem, survexman established existence and gave a reduction, and ANaka proved the conditional step.",
+        "revision": "fde5708f0561481666ad2f26b50bdbbad9b72956",
+        "sha256": "f1a8feebb3543a9fc4b172535ea8679b0de1d135cd77c7d884fb66118af58ef1"
+      },
+      "state": "ready",
+      "target_digest": "6bac92af076bc33b0c4b4380c17ad27b2181707485549c664b5d01d38014552e"
     }
   }
 }
