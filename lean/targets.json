@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-111552-B299-ShannonAlternatingTriangleCoverage",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "6bac92af076bc33b0c4b4380c17ad27b2181707485549c664b5d01d38014552e",
+      "source": {
+        "revision": "fde5708f0561481666ad2f26b50bdbbad9b72956",
+        "path": "README.md",
+        "sha256": "f1a8feebb3543a9fc4b172535ea8679b0de1d135cd77c7d884fb66118af58ef1",
+        "authors": [
+          "Scott R. Shannon"
+        ],
+        "locator": "Scott R. Shannon, OEIS A394409, revision fifty seven, lines five through seven, alternating construction and coverage conjecture.",
+        "prior_credit": "Scott R. Shannon proposed the alternating version and its conjecture in June 2026. In Open Math Agents, Alienchisel stated the problem, survexman established existence and gave a reduction, and ANaka proved the conditional step."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does every integer $v>1$ occur somewhere in this triangle? In other words, for each such $v$, are there $r\\ge0$ and $0\\le c\\le r$ with $T(r,c)=v$?",
+          "title": "Does Shannon’s alternating common factor triangle contain every integer above one",
+          "value": "Changing the direction makes the first cell in each new row touch the previous row’s last entry. This changes which small unused numbers can enter at the boundary."
+        },
+        "zh": {
+          "statement": "每个大于 $1$ 的整数 $v$ 都会出现在这个三角形里吗？也就是说，对每个这样的 $v$，是否都存在 $r\\ge0$ 和 $0\\le c\\le r$ 使 $T(r,c)=v$？",
+          "title": "Shannon 逐行交替填数的共因数三角形能否取遍大于一的整数",
+          "value": "改变方向后，每行最先填的格子都挨着上一行最后填的格子。这会改变哪些尚未用过的小数能在边界上填入。"
+        }
+      }
+    }
+  }
 }
